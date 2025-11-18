@@ -1,26 +1,29 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.705), rgba(0, 0, 0, 0.432)),url('/FondoPaginaPrincipal.jpeg');
+    background-color: rgba(0, 0, 0, 0.308);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 768px) {
+    body {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.705), rgba(0, 0, 0, 0.432)), url('/FondoPaginaPrincipal-mobile.jpeg');
+    }
+}
+
+@layer utilities {
+  .font-kalam {
+    font-family: var(--font-kalam);
+  }
+  
+  .font-caveat {
+    font-family: var(--font-caveat);
+  }
 }
