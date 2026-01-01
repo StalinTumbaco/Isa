@@ -8,7 +8,7 @@ export default function HomePage() {
 
     const handleClick = () => {
         playGlobalAudio();
-        router.push('/isabel');
+        router.push('/mensaje');
     };
 
     return (

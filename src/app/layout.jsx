@@ -35,7 +35,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="es" className={`${kalam.variable} ${caveat.variable}`}>
       <body>
-        <audio ref={audioRef} src="/AudioFondo.mp3" />
+        <audio ref={audioRef} src="/MusicaFondo.mp3" />
         {children}
       </body>
     </html>
