@@ -9,59 +9,59 @@ export default function FotosPage() {
     const photos = [
         {
             type: 'image',
-            src: '/momentos/foto1.jpg',
+            src: '/momentos/foto1.webp',
             message: 'Verte me recuerda lo lindo que es enamorarse',
-            leftIcon: '/bt21/bt21caballo.png',
-            rightIcon: '/bt21/bt21caballo.png'
+            leftIcon: '/bt21/bt21caballo.webp',
+            rightIcon: '/bt21/bt21caballo.webp'
         },
         {
             type: 'image',
-            src: '/momentos/foto2.jpg',
+            src: '/momentos/foto2.webp',
             message: 'Cada momento contigo es especial',
-            leftIcon: '/bt21/bt21corazon.png',
-            rightIcon: '/bt21/bt21corazon.png'
+            leftIcon: '/bt21/bt21corazon.webp',
+            rightIcon: '/bt21/bt21corazon.webp'
         },
         {
             type: 'image',
-            src: '/momentos/foto3.jpg',
+            src: '/momentos/foto3.webp',
             message: 'Hablar contigo es mi parte favorita del día',
-            leftIcon: '/bt21/bt21galleta.png',
-            rightIcon: '/bt21/bt21galleta.png'
+            leftIcon: '/bt21/bt21galleta.webp',
+            rightIcon: '/bt21/bt21galleta.webp'
         },
         {
             type: 'image',
-            src: '/momentos/foto4.jpg',
+            src: '/momentos/foto4.webp',
             message: 'Cada dia te amo más',
-            leftIcon: '/bt21/bt21koala.png',
-            rightIcon: '/bt21/bt21koala.png'
+            leftIcon: '/bt21/bt21koala.webp',
+            rightIcon: '/bt21/bt21koala.webp'
         },
         {
             type: 'image',
-            src: '/momentos/foto5.jpg',
+            src: '/momentos/foto5.webp',
             message: 'Llenaria mi galeria de solo fotos tuyas',
-            leftIcon: '/bt21/bt21conejo.png',
-            rightIcon: '/bt21/bt21conejo.png'
+            leftIcon: '/bt21/bt21conejo.webp',
+            rightIcon: '/bt21/bt21conejo.webp'
         },
         {
             type: 'video',
-            src: '/momentos/video1.mp4',
+            src: '/momentos/video1.webm',
             message: 'No existe nadie ni quiero que exista nadie mas',
-            leftIcon: '/bt21/bt21oveja.png',
-            rightIcon: '/bt21/bt21oveja.png'
+            leftIcon: '/bt21/bt21oveja.webp',
+            rightIcon: '/bt21/bt21oveja.webp'
         },
         {
             type: 'video',
-            src: '/momentos/video2.mp4',
+            src: '/momentos/video2.webm',
             message: 'Quiero que seas tu y solo tu',
-            leftIcon: '/bt21/bt21perro.png',
-            rightIcon: '/bt21/bt21perro.png'
+            leftIcon: '/bt21/bt21perro.webp',
+            rightIcon: '/bt21/bt21perro.webp'
         },
         {
             type: 'image',
-            src: '/momentos/foto8.jpg',
+            src: '/momentos/foto8.webp',
             message: 'Forever and always',
-            leftIcon: '/slytherin.png',
-            rightIcon: '/slytherin.png'
+            leftIcon: '/slytherin.webp',
+            rightIcon: '/slytherin.webp'
         }
     ];
 

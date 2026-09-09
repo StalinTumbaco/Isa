@@ -39,7 +39,7 @@ export default function FloresPage() {
                     <div className="flex flex-col items-center justify-center bg-white/90 rounded-3xl py-12 px-6 shadow-2xl border-4 border-red-600 min-h-[400px]">
                         <div className="text-8xl mb-3">
                             <Image
-                                src="/OliverFlores.jpg"
+                                src="/OliverFlores.webp"
                                 alt="elecciones Gift"
                                 width={200}
                                 height={200}

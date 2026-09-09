@@ -220,7 +220,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen1.jpg" alt="Primera imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen1.webp" alt="Primera imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -241,7 +241,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen2.jpg" alt="Segunda imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen2.webp" alt="Segunda imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -274,7 +274,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen3.jpg" alt="Tercera imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen3.webp" alt="Tercera imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -295,7 +295,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen4.jpg" alt="Cuarta imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen4.webp" alt="Cuarta imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -328,7 +328,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen5.jpg" alt="Quinta imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen5.webp" alt="Quinta imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -349,7 +349,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen6.jpg" alt="Sexta imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen6.webp" alt="Sexta imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -382,7 +382,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen7.jpg" alt="Séptima imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen7.webp" alt="Séptima imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -403,7 +403,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen8.jpg" alt="Octava imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen8.webp" alt="Octava imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -436,7 +436,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen9.jpg" alt="Novena imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen9.webp" alt="Novena imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -457,7 +457,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen10.jpg" alt="Décima imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen10.webp" alt="Décima imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -490,7 +490,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen11.jpg" alt="Undécima imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen11.webp" alt="Undécima imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -511,7 +511,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen12.jpg" alt="Duodécima imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen12.webp" alt="Duodécima imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -544,7 +544,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen13.jpg" alt="Decimotercera imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen13.webp" alt="Decimotercera imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -565,7 +565,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen14.jpg" alt="Decimocuarta imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen14.webp" alt="Decimocuarta imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -598,7 +598,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen15.jpg" alt="Decimoquinta imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen15.webp" alt="Decimoquinta imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -619,7 +619,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen16.jpg" alt="Decimosexta imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen16.webp" alt="Decimosexta imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -652,7 +652,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen17.jpg" alt="Decimoséptima imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen17.webp" alt="Decimoséptima imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -673,7 +673,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen18.jpg" alt="Decimoctava imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen18.webp" alt="Decimoctava imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -706,7 +706,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen19.jpg" alt="Decimonovena imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen19.webp" alt="Decimonovena imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -727,7 +727,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen20.jpg" alt="Vigésima imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen20.webp" alt="Vigésima imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -760,7 +760,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen21.jpg" alt="Vigesimoprimera imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen21.webp" alt="Vigesimoprimera imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -781,7 +781,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen22.jpg" alt="Vigesimosegunda imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen22.webp" alt="Vigesimosegunda imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 
@@ -814,7 +814,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado derecho, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen23.jpg" alt="Vigesimotercera imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen23.webp" alt="Vigesimotercera imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
                 </div>
@@ -835,7 +835,7 @@ export default function MensajePage() {
                     {/* Imagen - Lado izquierdo, 1/4 de la página */}
                     <div className="w-full md:w-1/4 flex items-center justify-center">
                         <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center">
-                            <img src="spotify/Imagen24.jpg" alt="Vigesimocuarta imagen" className="w-full h-full object-cover rounded-lg" />
+                            <img src="spotify/Imagen24.webp" alt="Vigesimocuarta imagen" className="w-full h-full object-cover rounded-lg" />
                         </div>
                     </div>
 

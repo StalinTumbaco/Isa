@@ -9,7 +9,7 @@ export default function IsabelPage() {
                 {/* GIF */}
                 <div className="mb-4 flex justify-center">
                     <Image
-                        src="/GiftElecciones.gif"
+                        src="/GiftElecciones.webp"
                         alt="elecciones Gift"
                         width={120}
                         height={120}
@@ -35,7 +35,7 @@ export default function IsabelPage() {
                         <div className="bg-white/60 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:bg-white transition-all shadow-lg border-4 border-red-600 aspect-square">
                             <div className="text-4xl mb-1">
                                 <Image
-                                    src="/bt21/bt21caballo.png"
+                                    src="/bt21/bt21caballo.webp"
                                     alt="Mang"
                                     width={120}
                                     height={120}
@@ -51,7 +51,7 @@ export default function IsabelPage() {
                         <div className="bg-white/60 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:bg-white transition-all shadow-lg border-4 border-red-600 aspect-square">
                             <div className="text-4xl mb-1">
                                 <Image
-                                    src="/bt21/bt21perro.png"
+                                    src="/bt21/bt21perro.webp"
                                     alt="Chimmy"
                                     width={120}
                                     height={120}
@@ -67,7 +67,7 @@ export default function IsabelPage() {
                         <div className="bg-white/60 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:bg-white transition-all shadow-lg border-4 border-red-600 aspect-square">
                             <div className="text-4xl mb-1">
                                 <Image
-                                    src="/bt21/bt21galleta.png"
+                                    src="/bt21/bt21galleta.webp"
                                     alt="Shooky"
                                     width={120}
                                     height={120}
@@ -83,7 +83,7 @@ export default function IsabelPage() {
                         <div className="bg-white/60 rounded-2xl p-4 flex flex-col items-center justify-center cursor-pointer hover:bg-white transition-all shadow-lg border-4 border-red-600 aspect-square">
                             <div className="text-4xl mb-1">
                                 <Image
-                                    src="/bt21/bt21oveja.png"
+                                    src="/bt21/bt21oveja.webp"
                                     alt="RJ"
                                     width={120}
                                     height={120}
